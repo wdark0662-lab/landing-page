@@ -67,24 +67,24 @@ export function AdminPanel() {
   return (
     <div className="min-h-screen bg-[#f9f6f2]">
       <header className="bg-[#151415] text-white shadow-lg sticky top-0 z-50">
-        <div className="max-w-7xl mx-auto px-6 py-4">
+        <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[70px] py-3 sm:py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2 sm:gap-4">
               <button
                 onClick={() => navigate("/")}
-                className="text-white/70 hover:text-white transition-colors"
+                className="text-white/70 hover:text-white transition-colors p-1"
               >
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
                 </svg>
               </button>
-              <h1 className="text-2xl font-semibold">Intigly Admin</h1>
+              <h1 className="text-lg sm:text-xl lg:text-2xl font-semibold">Intigly Admin</h1>
             </div>
-            <div className="flex items-center gap-4">
-              <span className="text-white/70 text-sm">{projects.length} projects</span>
+            <div className="flex items-center gap-2 sm:gap-4">
+              <span className="text-white/70 text-xs sm:text-sm hidden sm:inline">{projects.length} projects</span>
               <button
                 onClick={() => navigate("/projects")}
-                className="px-4 py-2 bg-white/10 hover:bg-white/20 rounded-lg transition-colors text-sm"
+                className="px-3 py-1.5 sm:px-4 sm:py-2 bg-white/10 hover:bg-white/20 rounded-lg transition-colors text-xs sm:text-sm"
               >
                 View Site
               </button>
@@ -95,7 +95,7 @@ export function AdminPanel() {
 
       {notification && (
         <div
-          className={`fixed top-20 right-6 z-50 px-6 py-3 rounded-lg shadow-lg transition-all duration-300 ${
+          className={`fixed top-16 sm:top-20 right-4 sm:right-6 z-50 px-4 sm:px-6 py-2 sm:py-3 rounded-lg shadow-lg transition-all duration-300 text-sm sm:text-base ${
             notification.type === "success" ? "bg-green-500 text-white" : "bg-red-500 text-white"
           }`}
         >
@@ -103,29 +103,30 @@ export function AdminPanel() {
         </div>
       )}
 
-      <main className="max-w-7xl mx-auto px-6 py-8">
+      <main className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-[70px] py-4 sm:py-6 lg:py-8">
         {view === "list" && (
           <>
-            <div className="flex items-center justify-between mb-8">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 sm:gap-0 mb-6 sm:mb-8">
               <div>
-                <h2 className="text-3xl font-semibold text-[#151415]">Projects</h2>
-                <p className="text-[#7d7b79] mt-1">Manage your portfolio projects</p>
+                <h2 className="text-2xl sm:text-3xl font-semibold text-[#151415]">Projects</h2>
+                <p className="text-[#7d7b79] mt-1 text-sm sm:text-base">Manage your portfolio projects</p>
               </div>
-              <div className="flex gap-3">
+              <div className="flex gap-2 sm:gap-3">
                 <button
                   onClick={handleResetToDefaults}
-                  className="px-4 py-2 border border-[#e8e8e8] text-[#7d7b79] hover:bg-[#e8e8e8] rounded-lg transition-colors"
+                  className="flex-1 sm:flex-none px-3 sm:px-4 py-2 border border-[#e8e8e8] text-[#7d7b79] hover:bg-[#e8e8e8] rounded-lg transition-colors text-sm"
                 >
-                  Reset to Defaults
+                  Reset
                 </button>
                 <button
                   onClick={() => setView("add")}
-                  className="px-6 py-2 bg-[#f26522] hover:bg-[#d9561c] text-white rounded-lg transition-colors flex items-center gap-2"
+                  className="flex-1 sm:flex-none px-4 sm:px-6 py-2 bg-[#f26522] hover:bg-[#d9561c] text-white rounded-lg transition-colors flex items-center justify-center gap-2 text-sm"
                 >
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
                   </svg>
-                  Add Project
+                  <span className="hidden sm:inline">Add Project</span>
+                  <span className="sm:hidden">Add</span>
                 </button>
               </div>
             </div>
@@ -140,16 +141,16 @@ export function AdminPanel() {
 
         {view === "add" && (
           <>
-            <div className="flex items-center gap-4 mb-8">
+            <div className="flex items-center gap-3 sm:gap-4 mb-6 sm:mb-8">
               <button
                 onClick={() => setView("list")}
-                className="text-[#7d7b79] hover:text-[#151415] transition-colors"
+                className="text-[#7d7b79] hover:text-[#151415] transition-colors p-1"
               >
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
                 </svg>
               </button>
-              <h2 className="text-3xl font-semibold text-[#151415]">Add New Project</h2>
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-semibold text-[#151415]">Add New Project</h2>
             </div>
             <ProjectForm onSubmit={handleAddProject} onCancel={() => setView("list")} />
           </>
@@ -157,19 +158,19 @@ export function AdminPanel() {
 
         {view === "edit" && editingProject && (
           <>
-            <div className="flex items-center gap-4 mb-8">
+            <div className="flex items-center gap-3 sm:gap-4 mb-6 sm:mb-8">
               <button
                 onClick={() => {
                   setView("list");
                   setEditingProject(null);
                 }}
-                className="text-[#7d7b79] hover:text-[#151415] transition-colors"
+                className="text-[#7d7b79] hover:text-[#151415] transition-colors p-1"
               >
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
                 </svg>
               </button>
-              <h2 className="text-3xl font-semibold text-[#151415]">Edit Project</h2>
+              <h2 className="text-xl sm:text-2xl lg:text-3xl font-semibold text-[#151415]">Edit Project</h2>
             </div>
             <ProjectForm
               initialData={editingProject}
