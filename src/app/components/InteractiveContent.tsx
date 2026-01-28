@@ -66,12 +66,12 @@ export function InteractiveContent({ sectionRefs, onButtonClick }: InteractiveCo
     >
       <div className="relative">
         {/* Section markers for scroll navigation */}
-        <div ref={sectionRefs.projects} data-section-id="projects" className="absolute top-0" />
-        <div ref={sectionRefs.services} data-section-id="services" className="absolute top-[500px]" />
-        <div ref={sectionRefs.manifesto} data-section-id="manifesto" className="absolute top-[1000px]" />
-        <div ref={sectionRefs.resources} data-section-id="resources" className="absolute top-[1500px]" />
-        <div ref={sectionRefs.howItWorks} data-section-id="how-it-works" className="absolute top-[2000px]" />
-        <div ref={sectionRefs.pricing} data-section-id="pricing" className="absolute top-[2500px]" />
+        <div ref={sectionRefs.projects as React.RefObject<HTMLDivElement>} data-section-id="projects" className="absolute top-0" />
+        <div ref={sectionRefs.services as React.RefObject<HTMLDivElement>} data-section-id="services" className="absolute top-[500px]" />
+        <div ref={sectionRefs.manifesto as React.RefObject<HTMLDivElement>} data-section-id="manifesto" className="absolute top-[1000px]" />
+        <div ref={sectionRefs.resources as React.RefObject<HTMLDivElement>} data-section-id="resources" className="absolute top-[1500px]" />
+        <div ref={sectionRefs.howItWorks as React.RefObject<HTMLDivElement>} data-section-id="how-it-works" className="absolute top-[2000px]" />
+        <div ref={sectionRefs.pricing as React.RefObject<HTMLDivElement>} data-section-id="pricing" className="absolute top-[2500px]" />
         
         <MainContent />
       </div>

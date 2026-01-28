@@ -1,6 +1,6 @@
 "use client";
 
-import svgPaths from "./svg-e0mvd2j1yh";
+import svgPaths from "@/components/icons/svg-paths";
 import imgImage269 from "../assets/image 2-1.png";
 import imgImage357 from "../assets/image 2-2.png";
 import imgImage214 from "../assets/image 2-3.png";

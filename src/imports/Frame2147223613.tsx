@@ -1,3 +1,5 @@
+"use client";
+
 import { svgPaths } from "@/components/icons";
 
 function Group1() {

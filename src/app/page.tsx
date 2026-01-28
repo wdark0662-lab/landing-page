@@ -23,12 +23,12 @@ export default function HomePage() {
   });
 
   const sectionRefs = {
-    projects: useRef<HTMLDivElement>(null),
-    services: useRef<HTMLDivElement>(null),
-    manifesto: useRef<HTMLDivElement>(null),
-    resources: useRef<HTMLDivElement>(null),
-    howItWorks: useRef<HTMLDivElement>(null),
-    pricing: useRef<HTMLDivElement>(null),
+    projects: useRef<HTMLDivElement | null>(null),
+    services: useRef<HTMLDivElement | null>(null),
+    manifesto: useRef<HTMLDivElement | null>(null),
+    resources: useRef<HTMLDivElement | null>(null),
+    howItWorks: useRef<HTMLDivElement | null>(null),
+    pricing: useRef<HTMLDivElement | null>(null),
   };
 
   const handleNavigation = (section: string) => {

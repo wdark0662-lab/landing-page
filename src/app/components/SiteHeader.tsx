@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import HeaderVisual from "@/imports/HeaderVisual";
+import HeaderVisual from "@/imports/Frame2147223613";
 
 interface SiteHeaderProps {
   onNavigate?: (section: string) => void;
