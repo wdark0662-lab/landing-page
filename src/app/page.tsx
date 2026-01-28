@@ -1,17 +1,16 @@
+"use client";
+
 import { useState, useRef, useEffect } from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useRouter, usePathname } from "next/navigation";
 import { HeroBackground } from "@/components/sections";
 import { InteractiveHeader } from "@/app/components/InteractiveHeader";
 import { InteractiveContent } from "@/app/components/InteractiveContent";
 import { CTAModal } from "@/app/components/CTAModal";
-import { OurWorksPageComplete } from "@/app/components/ourWorksPageComplete";
-import { BigCityPromotionsPage } from "@/app/components/BigCityPromotionsPage";
-import { AdminPanel } from "@/app/components/admin";
 import { asteriskPath } from "@/components/icons";
 
-export default function App() {
-  const navigate = useNavigate();
-  const location = useLocation();
+export default function HomePage() {
+  const router = useRouter();
+  const pathname = usePathname();
 
   const [modalState, setModalState] = useState<{
     isOpen: boolean;
@@ -23,7 +22,6 @@ export default function App() {
     description: "",
   });
 
-  // Refs for smooth scrolling to sections
   const sectionRefs = {
     projects: useRef<HTMLDivElement>(null),
     services: useRef<HTMLDivElement>(null),
@@ -35,29 +33,27 @@ export default function App() {
 
   const handleNavigation = (section: string) => {
     if (section === "projects") {
-      navigate("/projects");
+      router.push("/projects");
     } else if (section === "services") {
-      navigate("/services");
+      const ref = sectionRefs.services;
+      if (ref?.current) {
+        ref.current.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     } else if (section === "manifesto") {
-      navigate("/manifesto");
+      const ref = sectionRefs.manifesto;
+      if (ref?.current) {
+        ref.current.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     } else if (section === "resources") {
-      navigate("/resources");
+      const ref = sectionRefs.resources;
+      if (ref?.current) {
+        ref.current.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     } else if (section === "how-it-works") {
-      navigate("/howitworks");
-    }
-  };
-
-  const handleBackToHome = () => {
-    navigate("/");
-  };
-
-  const handleBackToWorks = () => {
-    navigate("/projects");
-  };
-
-  const handleProjectClick = (projectName: string) => {
-    if (projectName) {
-      navigate("/projects/bigcity");
+      const ref = sectionRefs.howItWorks;
+      if (ref?.current) {
+        ref.current.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
     }
   };
 
@@ -104,82 +100,19 @@ export default function App() {
     setModalState({ ...modalState, isOpen: false });
   };
 
-  // Scroll to the correct section on the home page based on the current route
   useEffect(() => {
-    const path = location.pathname;
-    const sectionMap: Record<string, keyof typeof sectionRefs | null> = {
-      "/": null,
-      "/projects": null,
-      "/services": "services",
-      "/manifesto": "manifesto",
-      "/resources": "resources",
-      "/howitworks": "howItWorks",
-    };
-
-    const sectionKey = sectionMap[path];
-
-    if (sectionKey) {
-      const ref = sectionRefs[sectionKey];
-      if (ref?.current) {
-        ref.current.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    } else if (path === "/") {
+    if (pathname === "/") {
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
-  }, [location.pathname]);
+  }, [pathname]);
 
-  // Route-based rendering
-  if (location.pathname === "/admin") {
-    return <AdminPanel />;
-  }
-
-  if (location.pathname.startsWith("/projects/bigcity")) {
-    return (
-      <div className="bg-white min-h-screen w-full overflow-x-hidden">
-        <BigCityPromotionsPage
-          onBackToWorks={handleBackToWorks}
-          onBackToHome={handleBackToHome}
-        />
-        <CTAModal
-          isOpen={modalState.isOpen}
-          onClose={closeModal}
-          title={modalState.title}
-          description={modalState.description}
-        />
-      </div>
-    );
-  }
-
-  if (location.pathname === "/projects") {
-    return (
-      <div>
-        <OurWorksPageComplete
-          onNavigate={handleNavigation}
-          onCTAClick={handleCTAClick}
-          onBackToHome={handleBackToHome}
-          onProjectClick={handleProjectClick}
-        />
-        <CTAModal
-          isOpen={modalState.isOpen}
-          onClose={closeModal}
-          title={modalState.title}
-          description={modalState.description}
-        />
-      </div>
-    );
-  }
-
-  // Otherwise, render the home page (for /, /services, /manifesto, /resources, /howitworks)
   return (
     <div className="bg-white min-h-screen w-full overflow-x-hidden">
-      {/* Hero Section with Header */}
       <div className="relative h-screen w-full overflow-hidden">
-        {/* Background gradient and decorative elements */}
         <div className="absolute inset-0">
           <HeroBackground />
         </div>
         
-        {/* Header Navigation - Full width */}
         <div className="absolute top-0 left-0 right-0 z-10 w-full">
           <InteractiveHeader 
             onNavigate={handleNavigation}
@@ -187,15 +120,12 @@ export default function App() {
           />
         </div>
         
-        {/* Hero Content - Horizontal layout with asterisk in center */}
         <div className="absolute inset-0 flex items-center justify-center z-[5]">
           <div className="flex items-center justify-between w-full max-w-[1300px] px-[70px] max-md:px-[20px] max-md:flex-col max-md:gap-[40px]">
-            {/* Left text */}
             <h1 className="font-['Atkinson_Hyperlegible_Next_VF:Regular',sans-serif] text-[#f9f6f2] text-[40px] sm:text-[48px] md:text-[56px] lg:text-[64px] leading-[1.1] tracking-tight animate-fade-in">
               Where design
             </h1>
             
-            {/* Center asterisk icon */}
             <div className="w-[61px] h-[56px] shrink-0 max-md:w-[40px] max-md:h-[37px]">
               <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 61 56.3446">
                 <g id="Frame 2147223770">
@@ -204,7 +134,6 @@ export default function App() {
               </svg>
             </div>
             
-            {/* Right text */}
             <h1 className="font-['Atkinson_Hyperlegible_Next_VF:Regular',sans-serif] text-[#f9f6f2] text-[40px] sm:text-[48px] md:text-[56px] lg:text-[64px] leading-[1.1] tracking-tight animate-fade-in">
               Meets integrity
             </h1>
@@ -212,7 +141,6 @@ export default function App() {
         </div>
       </div>
       
-      {/* Main Content Sections */}
       <div className="relative bg-white w-full">
         <InteractiveContent 
           sectionRefs={sectionRefs}
@@ -220,9 +148,8 @@ export default function App() {
         />
       </div>
 
-      {/* Admin Panel Button - Gear Icon */}
       <button
-        onClick={() => navigate("/admin")}
+        onClick={() => router.push("/admin")}
         className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#151415] hover:bg-[#f26522] rounded-full shadow-lg 
           flex items-center justify-center transition-all duration-300 hover:scale-110 hover:rotate-90
           hover:shadow-[0_10px_30px_rgba(242,101,34,0.4)] group"
@@ -249,7 +176,6 @@ export default function App() {
         </svg>
       </button>
 
-      {/* CTA Modal */}
       <CTAModal
         isOpen={modalState.isOpen}
         onClose={closeModal}

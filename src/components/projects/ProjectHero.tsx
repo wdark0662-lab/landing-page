@@ -21,7 +21,7 @@ export function ProjectHero({
         <img
           alt=""
           className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
-          src={imgHeroImage}
+          src={imgHeroImage.src}
         />
       </div>
 

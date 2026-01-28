@@ -7,7 +7,7 @@ function Frame4() {
   return (
     <div className="bg-white h-[202px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[391.25px] left-0 top-[-55px] w-[313px]" data-name="image 462">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage462} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage462.src} />
       </div>
     </div>
   );
@@ -49,7 +49,7 @@ function Frame5() {
   return (
     <div className="bg-white h-[202px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[202px] left-[-23.56px] top-0 w-[359.111px]" data-name="image 463">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage463} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage463.src} />
       </div>
     </div>
   );
@@ -91,7 +91,7 @@ function Frame6() {
   return (
     <div className="bg-white h-[202px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[376.452px] left-0 top-[-82px] w-[313px]" data-name="image 464">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage464} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage464.src} />
       </div>
     </div>
   );
@@ -133,7 +133,7 @@ function Frame7() {
   return (
     <div className="bg-white h-[202px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[469.713px] left-0 top-[-191px] w-[313px]" data-name="image 465">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage465} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage465.src} />
       </div>
     </div>
   );

@@ -1,5 +1,6 @@
-import { useState } from "react";
+"use client";
 
+import { useState } from "react";
 import OurWorksBase from "@/imports/ourWorks-39-197";
 import type { FilterType } from "@/components/projects";
 

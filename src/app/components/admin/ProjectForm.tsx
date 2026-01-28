@@ -1,3 +1,5 @@
+"use client";
+
 import { useState, useRef } from "react";
 import { useProjects } from "@/context/ProjectsContext";
 import { ProjectData, FilterType } from "@/store/projectsStore";

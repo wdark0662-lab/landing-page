@@ -1,7 +1,12 @@
-import imgProject1 from "@/assets/image 462.png";
-import imgProject2 from "@/assets/image 463.png";
-import imgProject3 from "@/assets/image 464.png";
-import imgProject4 from "@/assets/image 465.png";
+import imgProject1Imported from "@/assets/image 462.png";
+import imgProject2Imported from "@/assets/image 463.png";
+import imgProject3Imported from "@/assets/image 464.png";
+import imgProject4Imported from "@/assets/image 465.png";
+
+const imgProject1 = imgProject1Imported.src;
+const imgProject2 = imgProject2Imported.src;
+const imgProject3 = imgProject3Imported.src;
+const imgProject4 = imgProject4Imported.src;
 
 // Project tag badge component
 interface TagBadgeProps {

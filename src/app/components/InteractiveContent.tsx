@@ -1,6 +1,6 @@
+"use client";
+
 import { useState, useEffect } from "react";
-// MainContent is a large component (4000+ lines) that contains the entire home page content
-// It's kept in imports for now as it would need significant refactoring to split
 import MainContent from "@/imports/Frame2147223612";
 
 interface InteractiveContentProps {

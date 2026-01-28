@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Atkinson Hyperlegible Font */
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+/* Roboto Flex Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: #151415;
+  --card: #ffffff;
+  --card-foreground: #151415;
+  --popover: #ffffff;
+  --popover-foreground: #151415;
+  --primary: #f26522;
+  --primary-foreground: #ffffff;
+  --secondary: #f9f6f2;
+  --secondary-foreground: #151415;
+  --muted: #7d7b79;
+  --muted-foreground: #7d7b79;
+  --accent: #e9ebef;
+  --accent-foreground: #151415;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: #e8e8e8;
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --ring: #f26522;
+  --radius: 0.625rem;
+}
+
+.dark {
+  --background: #151415;
+  --foreground: #f9f6f2;
+  --card: #1a1a1a;
+  --card-foreground: #f9f6f2;
+  --popover: #151415;
+  --popover-foreground: #f9f6f2;
+  --primary: #f26522;
+  --primary-foreground: #ffffff;
+  --secondary: #252525;
+  --secondary-foreground: #f9f6f2;
+  --muted: #7d7b79;
+  --muted-foreground: #a0a0a0;
+  --accent: #252525;
+  --accent-foreground: #f9f6f2;
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+  --border: #333333;
+  --input: #252525;
+  --ring: #f26522;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Atkinson Hyperlegible', sans-serif;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  
+  /* Figma-generated CSS classes */
+  .css-ew64yg {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .css-4hzbpn {
+    margin: 0;
+    padding: 0;
+    word-break: break-word;
+  }
+  
+  .css-g0mm18 {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer utilities {
+  /* Custom animations for interactive components */
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: scale(0.95) translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+  
+  @keyframes priceChange {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+  }
+  
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes projectCardEntry {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .animate-fade-in {
+    animation: fade-in 1s ease-out forwards;
+  }
+}

@@ -15,7 +15,7 @@ function Slide() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At124912Pm1} 
+        src={imgScreenshot20251230At124912Pm1.src} 
       />
     </div>
   );
@@ -27,7 +27,7 @@ function Slide1() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At124653Pm1} 
+        src={imgScreenshot20251230At124653Pm1.src} 
       />
     </div>
   );
@@ -39,7 +39,7 @@ function Slide2() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At124932Pm1} 
+        src={imgScreenshot20251230At124932Pm1.src} 
       />
     </div>
   );
@@ -51,7 +51,7 @@ function Slide3() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At124943Pm1} 
+        src={imgScreenshot20251230At124943Pm1.src} 
       />
     </div>
   );
@@ -63,7 +63,7 @@ function Slide4() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At125129Pm1} 
+        src={imgScreenshot20251230At125129Pm1.src} 
       />
     </div>
   );
@@ -75,7 +75,7 @@ function Slide5() {
       <img 
         alt="" 
         className="h-full max-w-full object-contain pointer-events-none" 
-        src={imgScreenshot20251230At125122Pm1} 
+        src={imgScreenshot20251230At125122Pm1.src} 
       />
     </div>
   );
@@ -87,7 +87,7 @@ function Slide6() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At125111Pm1} 
+        src={imgScreenshot20251230At125111Pm1.src} 
       />
     </div>
   );
@@ -99,7 +99,7 @@ function Slide7() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At125148Pm1} 
+        src={imgScreenshot20251230At125148Pm1.src} 
       />
     </div>
   );
@@ -111,7 +111,7 @@ function Slide8() {
       <img 
         alt="" 
         className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none" 
-        src={imgScreenshot20251230At125252Pm1} 
+        src={imgScreenshot20251230At125252Pm1.src} 
       />
     </div>
   );

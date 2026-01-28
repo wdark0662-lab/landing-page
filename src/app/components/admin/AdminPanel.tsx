@@ -1,6 +1,9 @@
+"use client";
+
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useRouter } from "next/navigation";
 import { useProjects } from "@/context/ProjectsContext";
+import { useAuth } from "@/context/AuthContext";
 import { ProjectData } from "@/store/projectsStore";
 import { ProjectList } from "./ProjectList";
 import { ProjectForm } from "./ProjectForm";
@@ -8,8 +11,9 @@ import { ProjectForm } from "./ProjectForm";
 type AdminView = "list" | "add" | "edit";
 
 export function AdminPanel() {
-  const navigate = useNavigate();
+  const router = useRouter();
   const { projects, addProject, updateProject, deleteProject, resetToDefaults } = useProjects();
+  const { user, logout } = useAuth();
   const [view, setView] = useState<AdminView>("list");
   const [editingProject, setEditingProject] = useState<ProjectData | null>(null);
   const [notification, setNotification] = useState<{ type: "success" | "error"; message: string } | null>(null);
@@ -71,7 +75,7 @@ export function AdminPanel() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2 sm:gap-4">
               <button
-                onClick={() => navigate("/")}
+                onClick={() => router.push("/")}
                 className="text-white/70 hover:text-white transition-colors p-1"
               >
                 <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -81,12 +85,32 @@ export function AdminPanel() {
               <h1 className="text-lg sm:text-xl lg:text-2xl font-semibold">Intigly Admin</h1>
             </div>
             <div className="flex items-center gap-2 sm:gap-4">
-              <span className="text-white/70 text-xs sm:text-sm hidden sm:inline">{projects.length} projects</span>
+              {user && (
+                <div className="hidden sm:flex items-center gap-2 text-xs text-white/60">
+                  <span className="px-2 py-0.5 bg-[#f26522]/20 text-[#f26522] rounded-full text-[10px] font-medium">
+                    {user.role}
+                  </span>
+                  <span className="truncate max-w-[120px]">{user.email}</span>
+                </div>
+              )}
+              <span className="text-white/70 text-xs sm:text-sm hidden lg:inline">{projects.length} projects</span>
               <button
-                onClick={() => navigate("/projects")}
+                onClick={() => router.push("/projects")}
                 className="px-3 py-1.5 sm:px-4 sm:py-2 bg-white/10 hover:bg-white/20 rounded-lg transition-colors text-xs sm:text-sm"
               >
                 View Site
+              </button>
+              <button
+                onClick={() => {
+                  logout();
+                  router.push("/");
+                }}
+                className="px-3 py-1.5 sm:px-4 sm:py-2 bg-red-500/20 hover:bg-red-500/30 text-red-400 rounded-lg transition-colors text-xs sm:text-sm flex items-center gap-1"
+              >
+                <svg className="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                </svg>
+                <span className="hidden sm:inline">Logout</span>
               </button>
             </div>
           </div>

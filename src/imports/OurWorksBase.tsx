@@ -1,3 +1,5 @@
+"use client";
+
 import svgPaths from "./svg-e0mvd2j1yh";
 import imgImage269 from "../assets/image 2-1.png";
 import imgImage357 from "../assets/image 2-2.png";
@@ -259,7 +261,7 @@ function Frame40() {
     <div className="bg-white h-[434px] relative rounded-[24px] shrink-0 w-full cursor-pointer">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute h-[434px] left-[calc(50%+0.32px)] top-0 translate-x-[-50%] w-[626.866px] max-w-[626px]" data-name="image 269">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-auto size-full" src={imgImage269} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-auto size-full" src={imgImage269.src} />
         </div>
       </div>
       <div aria-hidden="true" className="absolute border border-[#e8e8e8] border-solid inset-0 pointer-events-none rounded-[24px]" />
@@ -323,7 +325,7 @@ function Frame41() {
     <div className="bg-white h-[434px] relative rounded-[24px] shrink-0 w-full">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute left-0 size-[626px] top-[-136px] max-w-[626px]" data-name="image 357">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage357} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage357.src} />
         </div>
       </div>
       <div aria-hidden="true" className="absolute border border-[#e8e8e8] border-solid inset-0 pointer-events-none rounded-[24px]" />
@@ -396,7 +398,7 @@ function Frame42() {
     <div className="bg-white h-[434px] relative rounded-[24px] shrink-0 w-full">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute h-[805.453px] left-1/2 top-[-265px] translate-x-[-50%] w-[626px] max-w-[626px]" data-name="image 214">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage214} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage214.src} />
         </div>
       </div>
       <div aria-hidden="true" className="absolute border border-[#e8e8e8] border-solid inset-0 pointer-events-none rounded-[24px]" />
@@ -460,7 +462,7 @@ function Frame61() {
     <div className="bg-white h-[434px] relative rounded-[24px] shrink-0 w-full">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute h-[782.5px] left-0 top-[-154px] w-[626px] max-w-[626px]" data-name="image 358">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage358} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage358.src} />
         </div>
       </div>
       <div aria-hidden="true" className="absolute border border-[#e8e8e8] border-solid inset-0 pointer-events-none rounded-[24px]" />
@@ -533,7 +535,7 @@ function Frame67() {
     <div className="bg-white h-[434px] relative rounded-[24px] shrink-0 w-full">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute h-[939px] left-0 top-[-252.5px] w-[626px] max-w-[626px]" data-name="image 359">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage359} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage359.src} />
         </div>
       </div>
       <div aria-hidden="true" className="absolute border border-[#e8e8e8] border-solid inset-0 pointer-events-none rounded-[24px]" />
@@ -597,7 +599,7 @@ function Frame72() {
     <div className="bg-white h-[434px] relative rounded-[24px] shrink-0 w-full">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute h-[782.5px] left-0 top-[-129px] w-[626px] max-w-[626px]" data-name="image 360">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage360} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage360.src} />
         </div>
       </div>
       <div aria-hidden="true" className="absolute border border-[#e8e8e8] border-solid inset-0 pointer-events-none rounded-[24px]" />
@@ -686,7 +688,7 @@ function Frame52({ activeFilter, onFilterChange, onProjectClick }: { activeFilte
 
 function Frame54({ activeFilter, onFilterChange, onProjectClick }: { activeFilter: FilterType; onFilterChange: (filter: FilterType) => void; onProjectClick?: (name: string) => void }) {
   return (
-    <div className="absolute content-stretch flex flex-col gap-[60px] max-md:gap-[30px] items-center left-[70px] max-md:left-[20px] top-[247px] w-[calc(100%-140px)] max-w-[1300px] max-md:w-[calc(100%-40px)]">
+    <div className="content-stretch flex flex-col gap-[60px] max-md:gap-[30px] items-center pt-[247px] pb-[60px] w-full max-w-[1440px] mx-auto px-[70px] max-md:px-[20px]">
       <Frame39 />
       <Frame52 activeFilter={activeFilter} onFilterChange={onFilterChange} onProjectClick={onProjectClick} />
     </div>
@@ -1064,7 +1066,7 @@ function Frame76() {
   return (
     <div className="bg-white h-[518px] overflow-clip relative w-full">
       <div className="absolute bottom-[-2418.29px] h-[3076.288px] left-[-1px] w-[120%]" data-name="image 129">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage129} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage129.src} />
       </div>
       <Frame35 />
       <Frame36 />
@@ -1088,10 +1090,10 @@ export default function OurWorks({ activeFilter = "All", onFilterChange, onProje
   };
 
   return (
-    <div className="bg-[#f9f6f2] relative w-full min-h-screen" data-name="Our works">
+    <div className="bg-[#f9f6f2] flex flex-col w-full min-h-screen" data-name="Our works">
       <Frame77 />
       <Frame54 activeFilter={activeFilter} onFilterChange={handleFilterChange} onProjectClick={onProjectClick} />
-      <div className="absolute flex h-[518px] items-center justify-center left-0 top-[2128px] w-full">
+      <div className="flex h-[518px] items-center justify-center w-full mt-auto">
         <div className="flex-none rotate-[180deg] w-full">
           <Frame76 />
         </div>

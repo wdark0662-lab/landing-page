@@ -1,3 +1,5 @@
+"use client";
+
 import { createContext, useContext, useState, useEffect, ReactNode, useCallback } from "react";
 import { projectsStore, ProjectData, FilterType, FILTER_OPTIONS, AVAILABLE_IMAGES } from "@/store/projectsStore";
 

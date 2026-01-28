@@ -1,3 +1,5 @@
+"use client";
+
 import { ProjectCard, ProjectData } from "./ProjectCard";
 import ProjectFilter from "./ProjectFilter";
 import type { FilterType } from "./ProjectFilter";

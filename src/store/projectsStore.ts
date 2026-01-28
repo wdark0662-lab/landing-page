@@ -1,9 +1,16 @@
-import imgProject1 from "@/assets/image 2-1.png";
-import imgProject2 from "@/assets/image 2-2.png";
-import imgProject3 from "@/assets/image 2-3.png";
-import imgProject4 from "@/assets/image 2-4.png";
-import imgProject5 from "@/assets/image 2-5.png";
-import imgProject6 from "@/assets/image 2-6.png";
+import imgProject1Imported from "@/assets/image 2-1.png";
+import imgProject2Imported from "@/assets/image 2-2.png";
+import imgProject3Imported from "@/assets/image 2-3.png";
+import imgProject4Imported from "@/assets/image 2-4.png";
+import imgProject5Imported from "@/assets/image 2-5.png";
+import imgProject6Imported from "@/assets/image 2-6.png";
+
+const imgProject1 = imgProject1Imported.src;
+const imgProject2 = imgProject2Imported.src;
+const imgProject3 = imgProject3Imported.src;
+const imgProject4 = imgProject4Imported.src;
+const imgProject5 = imgProject5Imported.src;
+const imgProject6 = imgProject6Imported.src;
 
 export type FilterType = "All" | "Design" | "Production" | "Writing & Strategy" | "Development";
 

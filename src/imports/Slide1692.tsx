@@ -15,7 +15,7 @@ export default function Slide() {
         <img
           alt=""
           className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
-          src={imgScreenshot20251230At124859Pm1}
+          src={imgScreenshot20251230At124859Pm1.src}
         />
       </div>
 

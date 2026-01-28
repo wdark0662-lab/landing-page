@@ -35,15 +35,15 @@ function Slide({ image, name, bgColor = "white", objectFit = "cover" }: SlidePro
 // Project slides gallery component
 export function ProjectSlides() {
   const slides = [
-    { image: imgSlide1, name: "Slide 16:9 - 1", bgColor: "white" },
-    { image: imgSlide2, name: "Slide 16:9 - 3", bgColor: "white" },
-    { image: imgSlide3, name: "Slide 16:9 - 4", bgColor: "white" },
-    { image: imgSlide4, name: "Slide 16:9 - 5", bgColor: "white" },
-    { image: imgSlide5, name: "Slide 16:9 - 6", bgColor: "white" },
-    { image: imgSlide6, name: "Slide 16:9 - 7", bgColor: "black", objectFit: "contain" as const },
-    { image: imgSlide7, name: "Slide 16:9 - 8", bgColor: "black" },
-    { image: imgSlide8, name: "Slide 16:9 - 9", bgColor: "black" },
-    { image: imgSlide9, name: "Slide 16:9 - 10", bgColor: "black" },
+    { image: imgSlide1.src, name: "Slide 16:9 - 1", bgColor: "white" },
+    { image: imgSlide2.src, name: "Slide 16:9 - 3", bgColor: "white" },
+    { image: imgSlide3.src, name: "Slide 16:9 - 4", bgColor: "white" },
+    { image: imgSlide4.src, name: "Slide 16:9 - 5", bgColor: "white" },
+    { image: imgSlide5.src, name: "Slide 16:9 - 6", bgColor: "white" },
+    { image: imgSlide6.src, name: "Slide 16:9 - 7", bgColor: "black", objectFit: "contain" as const },
+    { image: imgSlide7.src, name: "Slide 16:9 - 8", bgColor: "black" },
+    { image: imgSlide8.src, name: "Slide 16:9 - 9", bgColor: "black" },
+    { image: imgSlide9.src, name: "Slide 16:9 - 10", bgColor: "black" },
   ];
 
   return (

@@ -1,3 +1,5 @@
+"use client";
+
 import type React from "react";
 import { useState } from "react";
 import svgPaths from "./svg-kdufcq6zmp";
@@ -77,7 +79,7 @@ function Frame52() {
   return (
     <div className="h-[clamp(200px,35.49vw,511px)] overflow-clip relative rounded-[clamp(12px,1.67vw,24px)] shrink-0 w-full max-w-[903px] mx-auto">
       <div className="absolute h-full left-0 top-0 w-full" data-name="image 209">
-        <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={heroShowreelImg} />
+        <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={heroShowreelImg.src} />
       </div>
       <Frame64 />
     </div>
@@ -701,7 +703,7 @@ function Frame69() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute left-0 size-[479px] top-[-104px]" data-name="image 359">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectUiUxDesignImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectUiUxDesignImg.src} />
       </div>
       <Frame53 />
     </div>
@@ -770,7 +772,7 @@ function Frame70() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute h-[598.75px] left-0 top-[-135px] w-[479px]" data-name="image 358">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectMotionDesignImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectMotionDesignImg.src} />
       </div>
       <Frame54 />
     </div>
@@ -848,7 +850,7 @@ function Frame71() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute h-[598.75px] left-0 top-[-163px] w-[479px]" data-name="image 354">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectBrandIdentityImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectBrandIdentityImg.src} />
       </div>
       <Frame55 />
     </div>
@@ -917,7 +919,7 @@ function Frame72() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute h-[1179px] left-[-110px] top-[-851px] w-[699.794px]" data-name="image 353">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectPackagingMerchandiseImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectPackagingMerchandiseImg.src} />
       </div>
       <Frame62 />
     </div>
@@ -995,7 +997,7 @@ function Frame89() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute h-[625.095px] left-0 top-[-100px] w-[479px]" data-name="image 355">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectGraphicDesignImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectGraphicDesignImg.src} />
       </div>
       <Frame90 />
     </div>
@@ -1064,7 +1066,7 @@ function Frame95() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute h-[342.086px] left-0 top-[calc(50%+0.04px)] translate-y-[-50%] w-[479px]" data-name="image 213">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectProductDesignImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectProductDesignImg.src} />
       </div>
       <Frame96 />
     </div>
@@ -1142,7 +1144,7 @@ function Frame102() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute h-[718.5px] left-0 top-[-52px] w-[479px]" data-name="image 356">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectEmailTemplatesImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectEmailTemplatesImg.src} />
       </div>
       <Frame103 />
     </div>
@@ -1211,7 +1213,7 @@ function Frame108() {
     <div className="bg-[#151415] h-[268px] overflow-clip relative rounded-[16px] shrink-0 w-full">
       <div className="absolute h-[129px] left-[610px] top-[7px] w-[232px]" />
       <div className="absolute h-[359.25px] left-0 top-[-15px] w-[479px]" data-name="image 357">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectPresentationDesignImg} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={projectPresentationDesignImg.src} />
       </div>
       <Frame109 />
     </div>
@@ -1712,7 +1714,7 @@ function MaskGroup() {
 function MaskGroup1() {
   return (
     <div className="absolute contents left-[-19.73px] top-0" data-name="Mask group">
-      <div className="absolute bg-[#f26522] h-[132.434px] left-[-19.73px] mask-intersect mask-luminance mask-no-clip mask-no-repeat mask-position-[0px_0px] mask-size-[235.358px_132.434px] top-0 w-[235.55px]" style={{ maskImage: `url('${decorativeMask1Img}')` }} />
+      <div className="absolute bg-[#f26522] h-[132.434px] left-[-19.73px] mask-intersect mask-luminance mask-no-clip mask-no-repeat mask-position-[0px_0px] mask-size-[235.358px_132.434px] top-0 w-[235.55px]" style={{ maskImage: `url('${decorativeMask1Img.src}')` }} />
     </div>
   );
 }
@@ -1722,7 +1724,7 @@ function MaskGroup2() {
     <div className="absolute contents h-[119.071px] left-0 top-[107px] w-[67px]" data-name="Mask group">
       <div className="absolute flex h-[119.168px] items-center justify-center left-0 top-[106.9px] w-[67px]" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
         <div className="flex-none rotate-[270deg]">
-          <div className="bg-[#f26522] h-[67px] mask-intersect mask-luminance mask-no-clip mask-no-repeat mask-position-[0px_0.097px] mask-size-[67px_119.071px] opacity-80 w-[119.168px]" style={{ maskImage: `url('${decorativeMask2Img}')` }} />
+          <div className="bg-[#f26522] h-[67px] mask-intersect mask-luminance mask-no-clip mask-no-repeat mask-position-[0px_0.097px] mask-size-[67px_119.071px] opacity-80 w-[119.168px]" style={{ maskImage: `url('${decorativeMask2Img.src}')` }} />
         </div>
       </div>
     </div>
@@ -1773,7 +1775,7 @@ function Frame115() {
   return (
     <div className="bg-white flex-[1_0_0] h-[359px] min-h-px min-w-px overflow-clip relative rounded-[12px]">
       <div className="absolute h-[422px] left-[-180.5px] top-0 w-[578.963px]" data-name="image 415">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam1Img} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam1Img.src} />
       </div>
     </div>
   );
@@ -1834,7 +1836,7 @@ function Frame114() {
     <div className="bg-white h-[474px] relative rounded-[12px] shrink-0 w-full">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute h-[359px] left-[calc(50%+0.24px)] top-0 translate-x-[-50%] w-[538.5px]" data-name="image 414">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam2Img} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam2Img.src} />
         </div>
         <Frame120 />
       </div>
@@ -1855,7 +1857,7 @@ function Frame116() {
   return (
     <div className="bg-white flex-[1_0_0] h-[359px] min-h-px min-w-px overflow-clip relative rounded-[12px]">
       <div className="absolute left-[-12.01px] size-[359px] top-0" data-name="image 413">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam3Img} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam3Img.src} />
       </div>
     </div>
   );
@@ -1865,7 +1867,7 @@ function Frame113() {
   return (
     <div className="bg-white flex-[1_0_0] h-[292.581px] min-h-px min-w-px overflow-clip relative rounded-[12px]">
       <div className="absolute h-[293px] left-0 top-0 w-[217px]" data-name="image 434">
-        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam4Img} />
+        <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={aboutTeam4Img.src} />
       </div>
     </div>
   );
@@ -2110,7 +2112,7 @@ function Frame258() {
         <div className="flex-none rotate-[139.681deg]">
           <div className="blur-[42.55px] h-[396px] relative w-[336px]" data-name="image 425">
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
-              <img alt="" className="absolute h-[207.58%] left-[-28.57%] max-w-none top-[-107.58%] w-[163.1%]" src={decorativeBlurGlowImg} />
+              <img alt="" className="absolute h-[207.58%] left-[-28.57%] max-w-none top-[-107.58%] w-[163.1%]" src={decorativeBlurGlowImg.src} />
             </div>
           </div>
         </div>
@@ -2764,7 +2766,7 @@ function Pricing() {
       <div className="absolute flex h-[clamp(800px,132.12vw,1902.5px)] items-center justify-center left-1/2 top-[calc(50%+clamp(44px,6.09vw,87.75px))] translate-x-[-50%] translate-y-[-50%] w-full max-w-[1522px]">
         <div className="flex-none rotate-[180deg]">
           <div className="blur-[30.829px] h-full relative w-full" data-name="image 318">
-            <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={pricingBackgroundImg} />
+            <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={pricingBackgroundImg.src} />
           </div>
         </div>
       </div>
@@ -2787,7 +2789,7 @@ function Frame201() {
     <div className="backdrop-blur-[4.4px] bg-white h-[120px] opacity-50 overflow-clip relative rounded-[16px] shrink-0 w-[320px]">
       <div className="absolute h-[146px] left-[-55.21px] top-0 w-[429.422px]" data-name="image 330">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <img alt="" className="absolute left-0 max-w-none size-full top-0" src={resourcesCardBg1Img} />
+          <img alt="" className="absolute left-0 max-w-none size-full top-0" src={resourcesCardBg1Img.src} />
         </div>
       </div>
     </div>
@@ -2818,7 +2820,7 @@ function Frame199() {
     <div className="backdrop-blur-[4.4px] bg-white overflow-clip relative rounded-[16px] shrink-0 size-[320px]">
       <div className="absolute h-[320px] left-[-38px] top-0 w-[396px]" data-name="image 328">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <img alt="" className="absolute left-0 max-w-none size-full top-0" src={resourcesCardBg2Img} />
+          <img alt="" className="absolute left-0 max-w-none size-full top-0" src={resourcesCardBg2Img.src} />
         </div>
       </div>
       <Frame204 />
@@ -2831,7 +2833,7 @@ function Frame202() {
     <div className="backdrop-blur-[4.4px] bg-white h-[120px] opacity-50 overflow-clip relative rounded-[16px] shrink-0 w-[320px]">
       <div className="absolute h-[120px] left-[-50px] top-1/2 translate-y-[-50%] w-[433.875px]" data-name="image 329">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <img alt="" className="absolute h-full left-[0.01%] max-w-none top-0 w-[99.98%]" src={resourcesCardBg3Img} />
+          <img alt="" className="absolute h-full left-[0.01%] max-w-none top-0 w-[99.98%]" src={resourcesCardBg3Img.src} />
         </div>
       </div>
     </div>
@@ -2853,7 +2855,7 @@ function Frame209() {
     <div className="bg-white h-[293px] relative rounded-[16px] shrink-0 w-full">
       <div className="overflow-clip relative rounded-[inherit] size-full">
         <div className="absolute h-[521.158px] left-0 top-[-102px] w-[956px]" data-name="Screenshot 2025-12-29 at 12.19.22 PM 1">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={appScreenshotDemoImg} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={appScreenshotDemoImg.src} />
         </div>
       </div>
       <div aria-hidden="true" className="absolute border border-[#e8e8e8] border-solid inset-0 pointer-events-none rounded-[16px]" />
@@ -4220,7 +4222,7 @@ function Frame45() {
     <div className="bg-white h-[clamp(400px,60.63vw,873px)] overflow-clip relative w-full">
       <div className="absolute bottom-0 h-full left-0 w-full" data-name="image 129">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <img alt="" className="absolute h-[352.38%] left-0 max-w-none top-[-16.03%] w-[120.12%]" src={footerCtaBackgroundImg} />
+          <img alt="" className="absolute h-[352.38%] left-0 max-w-none top-[-16.03%] w-[120.12%]" src={footerCtaBackgroundImg.src} />
         </div>
       </div>
       <Frame46 />

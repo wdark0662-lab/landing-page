@@ -6,7 +6,7 @@ import imgImage465 from "../assets/image 465.png";
 function Frame4() {
   return (
     <div className="bg-white aspect-[313/202] overflow-clip relative rounded-[16px] shrink-0 w-full">
-      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage462} />
+      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage462.src} />
     </div>
   );
 }
@@ -46,7 +46,7 @@ function Frame9() {
 function Frame5() {
   return (
     <div className="bg-white aspect-[313/202] overflow-clip relative rounded-[16px] shrink-0 w-full">
-      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage463} />
+      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage463.src} />
     </div>
   );
 }
@@ -86,7 +86,7 @@ function Frame11() {
 function Frame6() {
   return (
     <div className="bg-white aspect-[313/202] overflow-clip relative rounded-[16px] shrink-0 w-full">
-      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage464} />
+      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage464.src} />
     </div>
   );
 }
@@ -126,7 +126,7 @@ function Frame12() {
 function Frame7() {
   return (
     <div className="bg-white aspect-[313/202] overflow-clip relative rounded-[16px] shrink-0 w-full">
-      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage465} />
+      <img alt="" className="absolute inset-0 w-full h-full object-cover pointer-events-none" src={imgImage465.src} />
     </div>
   );
 }

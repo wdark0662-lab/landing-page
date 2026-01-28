@@ -1,3 +1,5 @@
+"use client";
+
 import { useState, useRef, useEffect } from "react";
 import { ProjectHero, ProjectSlides, RelatedWorks } from "@/components/projects";
 import { Header } from "@/components/layout";
@@ -438,7 +440,7 @@ export function BigCityPromotionsPage({
     return (
       <div className="bg-white h-[518px] overflow-clip relative w-full">
         <div className="absolute bottom-[-2418.29px] h-[3076.288px] left-[-1px] w-[120%]" data-name="image 129">
-          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage129} />
+          <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage129.src} />
         </div>
         <FooterFrame35 />
         <FooterFrame36 />
