@@ -38,25 +38,10 @@ function Group1() {
   );
 }
 
-function Group2() {
-  return (
-    <div className="col-1 h-[18.996px] ml-0 mt-[11.43%] relative row-1 w-[30.283px]" data-name="Group">
-      <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 30.2831 18.9955">
-        <g id="Group">
-          <path d={svgPaths.p39950f80} fill="var(--fill-0, #F26522)" id="Vector" />
-          <path d={svgPaths.pdae3900} fill="var(--fill-0, #F26522)" id="Vector_2" />
-          <path d={svgPaths.p1146c600} fill="var(--fill-0, #F26522)" id="Vector_3" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
 function Group() {
   return (
     <div className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid items-[start] justify-items-[start] ml-0 mt-0 relative row-1" data-name="Group">
       <Group1 />
-      <Group2 />
     </div>
   );
 }
@@ -741,25 +726,10 @@ function Group4() {
   );
 }
 
-function Group5() {
-  return (
-    <div className="col-1 h-[18.995px] ml-0 mt-[11.43%] relative row-1 w-[30.283px]" data-name="Group">
-      <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 30.2831 18.9954">
-        <g id="Group">
-          <path d={svgPaths.p39950f80} fill="var(--fill-0, #F26522)" id="Vector" />
-          <path d={svgPaths.pdae3900} fill="var(--fill-0, #F26522)" id="Vector_2" />
-          <path d={svgPaths.p1146c600} fill="var(--fill-0, #F26522)" id="Vector_3" />
-        </g>
-      </svg>
-    </div>
-  );
-}
-
 function Group3() {
   return (
     <div className="col-1 grid-cols-[max-content] grid-rows-[max-content] inline-grid items-[start] justify-items-[start] ml-0 mt-0 relative row-1" data-name="Group">
       <Group4 />
-      <Group5 />
     </div>
   );
 }
